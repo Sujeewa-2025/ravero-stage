@@ -695,3 +695,20 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
 .signal-sec .morse{display:flex;justify-content:center}
 .signal-sec h2.sec{text-align:center}
 .signal-sec p.big,.signal-sec p.small{text-align:center;margin-left:auto;margin-right:auto}
+
+/* v10 hero: full-bleed macro background, like the live site */
+.hero-bg{position:absolute;inset:0;z-index:1;display:block!important;
+  background:#080808 url('img/aura-hero-macro.jpg') right center/cover no-repeat;
+  filter:brightness(.7) saturate(.9);animation:heroBg 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes heroBg{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+.hero::before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(90deg,rgba(8,8,8,.94) 0%,rgba(8,8,8,.78) 32%,rgba(8,8,8,.35) 62%,rgba(8,8,8,.15) 100%),
+             linear-gradient(0deg,rgba(13,13,13,1) 0%,rgba(13,13,13,0) 22%),
+             linear-gradient(180deg,rgba(8,8,8,.6) 0%,rgba(8,8,8,0) 18%)!important;
+  -webkit-mask:none!important;mask:none!important}
+.hero-grid{z-index:5}
+@media(max-width:900px){
+  .hero-grid{padding:140px var(--pad) 70px!important}
+  .hero-bg{background-position:78% 40%}
+  .hero::before{background:linear-gradient(90deg,rgba(8,8,8,.9),rgba(8,8,8,.72)),linear-gradient(0deg,#0d0d0d 0%,rgba(13,13,13,0) 25%)!important}
+}
