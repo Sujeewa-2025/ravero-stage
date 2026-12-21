@@ -232,3 +232,24 @@ const y = document.getElementById("year"); if (y) y.textContent = new Date().get
     if(tz) tz.textContent=n.toLocaleDateString('en-GB',{timeZone:'Europe/London',timeZoneName:'short'}).includes('BST')?'BST':'GMT';}
   u(); setInterval(u,1000);
 })();
+
+/* Collection cards: zoom every watch to the same close-up framing as Aura */
+(function(){
+  const TARGET_W = 0.86;   // watch case width as a share of the card width
+  const TARGET_Y = 0.40;   // where the case centre sits, from the top of the card
+  const cards = document.querySelectorAll('.card-img[data-fw]');
+  function frame(){
+    cards.forEach(el=>{
+      const cw = el.clientWidth, ch = el.clientHeight; if(!cw||!ch) return;
+      const fx=+el.dataset.fx, fy=+el.dataset.fy, fw=+el.dataset.fw, ar=el.dataset.ih/el.dataset.iw;
+      let w = cw * TARGET_W / fw;
+      w = Math.max(w, cw, ch/ar);                 // never leave empty edges
+      const h = w*ar;
+      let x = cw/2 - fx*w, y = ch*TARGET_Y - fy*h;
+      x = Math.min(0, Math.max(cw-w, x)); y = Math.min(0, Math.max(ch-h, y));
+      el.style.backgroundSize = `${w}px ${h}px`;
+      el.style.backgroundPosition = `${x}px ${y}px`;
+    });
+  }
+  frame(); addEventListener('resize', frame);
+})();
