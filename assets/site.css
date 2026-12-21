@@ -754,3 +754,11 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
   .hero-bg{background-position:72% center!important}
   .hero::before{background:linear-gradient(90deg,rgba(8,8,8,.85),rgba(8,8,8,.55)),linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 25%)!important}
 }
+
+/* v15: Prabath's orange Aura chrono, cropped and angled like the live hero */
+.hero-bg{background-image:url('img/aura-hero-v3.jpg?v=15b')!important;background-position:center center!important;filter:brightness(.55) contrast(1.1)!important}
+.hero::before{background:
+  linear-gradient(90deg,rgba(8,8,8,.82) 0%,rgba(8,8,8,.55) 30%,rgba(8,8,8,.12) 60%,rgba(8,8,8,0) 100%),
+  radial-gradient(120% 90% at 70% 45%,rgba(8,8,8,0) 45%,rgba(8,8,8,.55) 100%),
+  linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,.5) 12%,rgba(10,10,10,0) 30%)!important}
+@media(max-width:900px){.hero-bg{background-position:62% center!important}}
