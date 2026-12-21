@@ -698,7 +698,7 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
 
 /* v10 hero: full-bleed macro background, like the live site */
 .hero-bg{position:absolute;inset:0;z-index:1;display:block!important;
-  background:#080808 url('img/aura-hero-macro.jpg?v=11') right center/cover no-repeat;
+  background:#080808 url('img/aura-hero-macro.jpg?v=12') right center/cover no-repeat;
   filter:brightness(.7) saturate(.9);animation:heroBg 2.4s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes heroBg{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
 .hero::before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;
@@ -722,3 +722,16 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
 .hero h1{font-size:clamp(48px,min(7vw,10.5vh),128px)}
 .hero-grid{padding-top:130px!important;padding-bottom:70px!important}
 .hero-eyebrow{margin-bottom:clamp(18px,3vh,34px)}
+
+/* v12: live-site hero wording, clearer Signal text, simpler collections */
+.hero h1 .l3b{display:block;white-space:nowrap;opacity:0;transform:translateY(24px);animation:rise .9s cubic-bezier(.2,.7,.2,1) .55s forwards}
+.hero h1 .l2.red{animation:rise .9s cubic-bezier(.2,.7,.2,1) .35s forwards}
+.hero-rule{margin-bottom:26px!important}
+.hero-tag{position:relative;display:inline-flex;align-items:center;gap:12px;font-size:10.5px;font-weight:600;line-height:1.4;letter-spacing:.22em;text-transform:uppercase;color:#b8b8b8;max-width:480px;margin:0 0 34px;padding:12px 18px 12px 16px;border-left:2px solid #CC0000;background:linear-gradient(90deg,rgba(204,0,0,.14),rgba(255,255,255,.035));box-shadow:inset 0 0 0 1px rgba(255,255,255,.045);opacity:0;animation:rise .8s ease .6s forwards}
+.hero-tag::before{content:'';width:26px;height:1px;background:#CC0000;flex:0 0 auto}
+.hero .hero-cta{margin-top:0}
+.signal-sec p.big{font-family:'Montserrat',sans-serif;font-weight:400;font-size:clamp(20px,2.1vw,28px);line-height:1.6;color:#F4F1EC;max-width:860px}
+.signal-sec p.big b{font-weight:700;color:#e01b1b}
+.signal-sec p.small{font-family:'Montserrat',sans-serif;font-weight:400;font-size:clamp(15px,1.15vw,17px);line-height:1.85;color:#cfccc7;max-width:700px;margin-top:30px}
+.coll-head{display:block}
+.watch-sec p.lead{font-size:clamp(15px,1.15vw,17px);line-height:1.85;color:#cfccc7;font-weight:400;max-width:520px}
