@@ -698,7 +698,7 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
 
 /* v10 hero: full-bleed macro background, like the live site */
 .hero-bg{position:absolute;inset:0;z-index:1;display:block!important;
-  background:#080808 url('img/aura-hero-macro.jpg') right center/cover no-repeat;
+  background:#080808 url('img/aura-hero-macro.jpg?v=11') right center/cover no-repeat;
   filter:brightness(.7) saturate(.9);animation:heroBg 2.4s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes heroBg{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
 .hero::before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;
@@ -712,3 +712,13 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
   .hero-bg{background-position:78% 40%}
   .hero::before{background:linear-gradient(90deg,rgba(8,8,8,.9),rgba(8,8,8,.72)),linear-gradient(0deg,#0d0d0d 0%,rgba(13,13,13,0) 25%)!important}
 }
+
+/* v11 hero balance: centred dial, softer fade, text fits short screens */
+.hero-bg{background-position:60% 50%!important;filter:brightness(.78)!important}
+.hero::before{background:
+  linear-gradient(90deg,rgba(8,8,8,.92) 0%,rgba(8,8,8,.7) 30%,rgba(8,8,8,.25) 58%,rgba(8,8,8,.1) 80%,rgba(8,8,8,.35) 100%),
+  linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,.6) 14%,rgba(10,10,10,0) 34%),
+  linear-gradient(180deg,rgba(8,8,8,.75) 0%,rgba(8,8,8,0) 22%)!important}
+.hero h1{font-size:clamp(48px,min(7vw,10.5vh),128px)}
+.hero-grid{padding-top:130px!important;padding-bottom:70px!important}
+.hero-eyebrow{margin-bottom:clamp(18px,3vh,34px)}
