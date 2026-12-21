@@ -762,3 +762,13 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
   radial-gradient(120% 90% at 70% 45%,rgba(8,8,8,0) 45%,rgba(8,8,8,.55) 100%),
   linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,.5) 12%,rgba(10,10,10,0) 30%)!important}
 @media(max-width:900px){.hero-bg{background-position:62% center!important}}
+
+/* v17: Prabath's final hero render, used as is (starts below the nav so the Signal shows) */
+.hero-bg{top:96px!important;background-image:url('img/aura-hero-v4.jpg?v=17')!important;background-position:right top!important;background-size:cover!important;filter:none!important}
+.hero::before{background:
+  linear-gradient(90deg,rgba(8,8,8,.55) 0%,rgba(8,8,8,.25) 30%,rgba(8,8,8,0) 50%),
+  linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 16%)!important}
+@media(max-width:900px){
+  .hero-bg{background-position:68% top!important}
+  .hero::before{background:linear-gradient(90deg,rgba(8,8,8,.85),rgba(8,8,8,.5)),linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 25%)!important}
+}
