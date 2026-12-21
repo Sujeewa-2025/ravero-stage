@@ -222,3 +222,13 @@ const io = "IntersectionObserver" in window ? new IntersectionObserver(es=>{
 document.querySelectorAll(".rv").forEach(el=> io ? io.observe(el) : el.classList.add("in"));
 
 const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
+
+/* Live London time badge (as on raverolondon.com) */
+(function(){
+  var el=document.getElementById('londonTime'), tz=document.querySelector('.ltb-tz');
+  if(!el) return;
+  function u(){var n=new Date();
+    el.textContent=n.toLocaleTimeString('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+    if(tz) tz.textContent=n.toLocaleDateString('en-GB',{timeZone:'Europe/London',timeZoneName:'short'}).includes('BST')?'BST':'GMT';}
+  u(); setInterval(u,1000);
+})();
