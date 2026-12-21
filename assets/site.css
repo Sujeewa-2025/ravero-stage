@@ -790,3 +790,11 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
   .hero::before{background:linear-gradient(90deg,rgba(8,8,8,.7),rgba(8,8,8,.35)),linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 25%)!important}
 }
 @media (prefers-reduced-motion:reduce){.hero-bg{animation:none!important;opacity:1}}
+
+/* v19: dial nearly hidden, RAVERO LONDON AURA is the focal point (grading baked into the image) */
+.hero-bg{background-image:url('img/aura-hero-v6.jpg?v=19b')!important;filter:none!important}
+.hero::before{background:
+  linear-gradient(90deg,rgba(8,8,8,.75) 0%,rgba(8,8,8,.4) 35%,rgba(8,8,8,0) 60%),
+  radial-gradient(130% 100% at 72% 45%,rgba(8,8,8,0) 50%,rgba(8,8,8,.55) 100%),
+  linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 18%)!important}
+@media(max-width:900px){.hero-bg{filter:none!important}}
