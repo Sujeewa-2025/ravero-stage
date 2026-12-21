@@ -679,3 +679,19 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
 .card .moment-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .card:hover .moment-img{transform:scale(1.04)}
 .card .cap{background:linear-gradient(transparent, rgba(8,8,9,.55) 30%, rgba(8,8,9,.95))}
+
+/* v9 order: hero > Aura > Signal > Collections > Moments */
+.hero-eyebrow b.red{color:#CC0000}
+.watch-sec .watch-stage{display:flex;justify-content:center}
+.watch-sec .aura-photo{max-width:520px}
+.watch-sec .hero-cta{margin-top:40px}
+.btn-buy{border:none;cursor:pointer;font-family:inherit}
+.signup{margin-top:72px}
+.signup h3{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,2.4vw,32px);font-weight:600;margin-bottom:22px}
+.signup .wait-form{margin-top:0;max-width:560px}
+.wait-form button:disabled{opacity:1;cursor:default}
+.wait-form input:disabled{opacity:.6}
+.signal-sec .wrap{text-align:center}
+.signal-sec .morse{display:flex;justify-content:center}
+.signal-sec h2.sec{text-align:center}
+.signal-sec p.big,.signal-sec p.small{text-align:center;margin-left:auto;margin-right:auto}

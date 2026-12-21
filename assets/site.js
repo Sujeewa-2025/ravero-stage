@@ -191,27 +191,19 @@ document.querySelectorAll("[data-dial]").forEach(el=>{
   el.innerHTML = dialSVG({name: el.dataset.dial, size: +(el.dataset.size||420)});
 });
 
-/* ---------- Waitlist ---------- */
+/* ---------- Email sign-up ---------- */
 const form = document.getElementById("wait-form");
 if (form){
   form.addEventListener("submit", async e=>{
     e.preventDefault();
-    const data = Object.fromEntries(new FormData(form).entries());
-    data.submittedAt = new Date().toISOString();
-    try{
-      if (FORM_ENDPOINT){
-        const r = await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)});
+    const btn = form.querySelector("button");
+    if (FORM_ENDPOINT){
+      try{
+        const r = await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(form).entries()))});
         if(!r.ok) throw new Error("send failed");
-      } else {
-        const list = JSON.parse(localStorage.getItem("ravero_waitlist_demo")||"[]");
-        list.push(data);
-        localStorage.setItem("ravero_waitlist_demo", JSON.stringify(list));
-      }
-      form.style.display="none";
-      document.getElementById("wait-done").style.display="block";
-    }catch(err){
-      const n=document.getElementById("wait-err"); if(n) n.style.display="block";
+      }catch(err){ return; }
     }
+    btn.textContent = "Thank you"; btn.disabled = true; form.querySelector("input").disabled = true;
   });
 }
 

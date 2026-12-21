@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RAVERO London — Before you speak. They know.</title>
-<meta name="claude:search" content="A one-page staging website for RAVERO London, a fashion-sport watch brand, made as an investor preview. Visitors meet the first drop, Aura, learn the Morse R Signal mark, browse six collections and join a waitlist. Dark slate look with a signal red accent and bold uppercase headlines, like a direct-to-consumer brand launch page.">
-<meta name="description" content="RAVERO London. Fashion-sport watches designed in London. Aura is the first drop. Join the waitlist.">
-<!-- Staging: keep out of search engines until launch -->
+<meta name="claude:search" content="The home page of RAVERO London, a fashion-sport watch brand. Visitors meet Aura, learn the Morse R Signal mark, browse six collections and see the watches worn in real moments. Dark slate look with a signal red accent and bold uppercase headlines, like a direct-to-consumer brand launch page.">
+<meta name="description" content="RAVERO London. Fashion-sport watches designed in London. Before you speak. They know.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="RAVERO London — Before you speak. They know.">
 <meta property="og:description" content="Fashion-sport watches designed in London. Aura is the first drop.">
@@ -20,8 +19,6 @@
 </head>
 <body>
 
-<div class="stage-bar"><b>●</b> Staging preview · Investor presentation · Not open for sale</div>
-
 <!-- ============ NAV ============ -->
 <nav id="navbar">
   <a class="nav-logo" href="#top" aria-label="RAVERO London home">
@@ -34,13 +31,12 @@
     <div class="nav-l">— LONDON —</div>
   </a>
   <div class="nav-links">
-    <a class="nav-link active" href="#top">Home</a>
+    <a class="nav-link" href="#aura">Aura</a>
+    <a class="nav-link" href="#signal">The Signal</a>
     <a class="nav-link" href="#collections">Collections</a>
-    <a class="nav-link" href="#story">Our Story</a>
-    <a class="nav-link" href="#waitlist">Waitlist</a>
-    <a class="nav-link" href="#contact">Contact</a>
+    <a class="nav-link" href="#moments">Moments</a>
   </div>
-  <a class="nav-btn" href="#waitlist">Join the Waitlist</a>
+  <a class="nav-btn" href="#aura">Meet Aura</a>
 </nav>
 
 <!-- ============ HERO ============ -->
@@ -48,19 +44,14 @@
   <div class="hero-light" aria-hidden="true"></div>
   <div class="hero-grid wrap">
     <div class="hero-copy">
-      <div class="hero-eyebrow">Drop 01 · Aura · Designed in London</div>
+      <div class="hero-eyebrow">RAVERO <b class="red">·</b> Designed in London</div>
       <h1><span class="l1">Before</span><span class="l2">you speak.</span><span class="l3 red">They know.</span></h1>
       <div class="hero-rule"></div>
-      <p class="sub">Aura. A black octagonal case, eight exposed screws, and one red mark at twelve: <b>dot. dash. dot.</b> The letter R in Morse. Most people see a striking watch. The ones who know the code, know.</p>
+      <p class="sub">One watch, built for the moment before everything changes. The interview. The first date. The door you almost didn't knock on.</p>
       <div class="hero-cta">
-        <a class="btn btn-solid" href="#waitlist">Join the Aura waitlist</a>
-        <a class="btn btn-ghost" href="#collections">Explore Collections</a>
+        <a class="btn btn-solid" href="#aura">Meet Aura</a>
+        <a class="btn btn-ghost" href="#signal">What is the Signal?</a>
       </div>
-      <ul class="hero-facts">
-        <li><b>40mm</b>London Slate case</li>
-        <li><b>Quartz</b>Precision movement</li>
-        <li><b>£149</b>Planned price</li>
-      </ul>
     </div>
     <div class="hero-watch">
       <div class="hero-halo" aria-hidden="true"></div>
@@ -73,6 +64,37 @@
   <div class="scroll-hint">Scroll ↓</div>
 </header>
 
+<!-- ============ AURA ============ -->
+<section class="watch-sec" id="aura">
+  <div class="wrap grid2">
+    <div class="rv">
+      <div class="sec-label">The Hero Collection</div>
+      <h2 class="sec">Aura.<br>Quiet Dominance.</h2>
+      <p class="lead">For the ones who don't need to raise their voice. A near-black dial, nothing wasted, and the Signal at twelve — visible across any room.</p>
+      <div class="specs">
+        <div class="spec"><b>40mm</b><span>London Slate case</span></div>
+        <div class="spec"><b>Quartz</b><span>Precision movement</span></div>
+        <div class="spec"><b>£149</b><span>No compromise</span></div>
+      </div>
+      <div class="hero-cta"><button class="btn btn-solid btn-buy" type="button">Buy now</button></div>
+    </div>
+    <div class="watch-stage rv">
+      <div class="aura-photo"><img src="assets/img/aura-front.jpg" alt="RAVERO Aura, front view: black octagonal case, textured black dial and the red Signal at twelve" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE SIGNAL ============ -->
+<section class="signal-sec" id="signal">
+  <div class="wrap">
+    <div class="morse" aria-hidden="true"><i class="dot"></i><i class="dash"></i><i class="dot2"></i></div>
+    <div class="sec-label" style="margin-bottom:14px">Our Mark</div>
+    <h2 class="sec">The Signal.</h2>
+    <p class="big">Every RAVERO carries it at twelve: <b>dot. dash. dot.</b> The letter R, written in Morse — the original language of signals — in Signal Red.</p>
+    <p class="small">Morse is how the world spoke without speaking. So does a RAVERO. No other element on the dial competes with it, and no RAVERO ships without it. Most people see a striking mark. The ones who know the code — know.</p>
+  </div>
+</section>
+
 <!-- ============ COLLECTIONS ============ -->
 <section class="coll-sec" id="collections">
   <div class="wrap">
@@ -84,19 +106,19 @@
       <p class="lead" style="margin-top:0;max-width:420px">Each collection carries a different meaning, in one sharp London visual language. Quartz precision, priced from £80 to £200.</p>
     </div>
     <div class="col-grid">
-      <a class="col-card c-aura is-live" href="#collections">
+      <a class="col-card c-aura is-live" href="#aura">
         <div class="card-img" data-fx="0.47" data-fy="0.47" data-fw="0.83" data-iw="1086" data-ih="1448" style="background-image:url('assets/img/aura-angle-a.jpg')"></div>
         <div class="card-overlay"></div>
-        <div class="card-num">01</div><div class="card-drop">Drop 01 · Now on the waitlist</div>
+        <div class="card-num">01</div><div class="card-drop">Drop 01</div>
         <div class="card-body">
           <div class="card-name">Aura</div>
           <div class="card-territory">Quiet Dominance</div>
           <div class="card-rule"></div>
           <div class="card-desc">Presence before words. For those who command attention without trying too hard.</div>
-          <div class="card-explore">Join the waitlist</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
-      <a class="col-card c-forge" href="#waitlist">
+      <a class="col-card c-forge" href="#collections">
         <div class="card-img" data-fx="0.5" data-fy="0.455" data-fw="0.61" data-iw="1122" data-ih="1402" style="background-image:url('assets/img/forge-v2.jpg')"></div>
         <div class="card-overlay"></div>
         <div class="card-num">02</div><div class="card-drop">Drop 02</div>
@@ -105,10 +127,10 @@
           <div class="card-territory">The Becoming</div>
           <div class="card-rule"></div>
           <div class="card-desc">Transformation under pressure. Discipline today, strength tomorrow. Home of the Forge Chrono Sport.</div>
-          <div class="card-explore">Get drop news</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
-      <a class="col-card c-kin" href="#waitlist">
+      <a class="col-card c-kin" href="#collections">
         <div class="card-img" data-fx="0.495" data-fy="0.455" data-fw="0.5" data-iw="1122" data-ih="1402" style="background-image:url('assets/img/kin-v2.jpg')"></div>
         <div class="card-overlay"></div>
         <div class="card-num">03</div><div class="card-drop">Drop 03</div>
@@ -117,10 +139,10 @@
           <div class="card-territory">Urban Belonging</div>
           <div class="card-rule"></div>
           <div class="card-desc">Tribe. Friendship. City movement. A watch for shared identity.</div>
-          <div class="card-explore">Get drop news</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
-      <a class="col-card c-meridian" href="#waitlist">
+      <a class="col-card c-meridian" href="#collections">
         <div class="card-img" data-fx="0.49" data-fy="0.455" data-fw="0.6" data-iw="1025" data-ih="1535" style="background-image:url('assets/img/meridian-v2.jpg')"></div>
         <div class="card-overlay"></div>
         <div class="card-num">04</div><div class="card-drop">Drop 04</div>
@@ -129,10 +151,10 @@
           <div class="card-territory">Time, Owned</div>
           <div class="card-rule"></div>
           <div class="card-desc">Intentional living, inspired by Greenwich. Own your hour. Own your direction.</div>
-          <div class="card-explore">Get drop news</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
-      <a class="col-card c-true" href="#waitlist">
+      <a class="col-card c-true" href="#collections">
         <div class="card-img" data-fx="0.5" data-fy="0.49" data-fw="0.59" data-iw="1122" data-ih="1402" style="background-image:url('assets/img/true-v2.jpg')"></div>
         <div class="card-overlay"></div>
         <div class="card-num">05</div><div class="card-drop">Drop 05</div>
@@ -141,10 +163,10 @@
           <div class="card-territory">Real Over Perfect</div>
           <div class="card-rule"></div>
           <div class="card-desc">Authentic. Unfiltered. Built for real life. No filter. No fake.</div>
-          <div class="card-explore">Get drop news</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
-      <a class="col-card c-prime" href="#waitlist">
+      <a class="col-card c-prime" href="#collections">
         <div class="card-img" data-fx="0.52" data-fy="0.445" data-fw="0.6" data-iw="1122" data-ih="1402" style="background-image:url('assets/img/prime-v2.jpg')"></div>
         <div class="card-overlay"></div>
         <div class="card-num">06</div><div class="card-drop">Drop 06</div>
@@ -153,62 +175,21 @@
           <div class="card-territory">The Confidence Shift</div>
           <div class="card-rule"></div>
           <div class="card-desc">Ready for important moments. Milestones. New beginnings. The first step that changes everything.</div>
-          <div class="card-explore">Get drop news</div>
+          <div class="card-explore">Explore</div>
         </div>
       </a>
     </div>
-
-      </div>
-</section>
-
-<!-- ============ OUR STORY (live-site layout) ============ -->
-<section id="story">
-  <div class="story-wrap">
-    <div class="story-copy">
-      <div class="sec-label">Our Story</div>
-      <h2 class="story-headline">Presence Is Built.<br><span>Not Borrowed.</span></h2>
-      <p class="story-lead">RAVERO London was created for a new generation of watch buyers — people who move with confidence, dress with intention, and understand that style speaks before words do.</p>
-      <p class="story-body">We do not build collections around trends. We build them around identity. <strong>Every watch is designed to signal something real</strong> — ambition, discipline, movement, loyalty, direction, and authenticity.</p>
-      <p class="story-body">And every RAVERO carries the same mark at twelve: <strong>dot. dash. dot.</strong> The letter R in Morse, in Signal Red. Most people see a striking watch. The ones who know the code, know.</p>
-      <div class="story-quote">“Six collections. One identity. Before you speak, they know.”</div>
-      <div class="story-points">
-        <div class="story-point"><div class="story-point-kicker">01</div><div class="story-point-title">Designed for Presence</div><div class="story-point-body">Bold, confident watch design for people who want to be noticed without over-explaining themselves.</div></div>
-        <div class="story-point"><div class="story-point-kicker">02</div><div class="story-point-title">Built Around Identity</div><div class="story-point-body">Six collections shaped around different mindsets, each with its own meaning and one shared London look.</div></div>
-        <div class="story-point"><div class="story-point-kicker">03</div><div class="story-point-title">Priced to Be Worn</div><div class="story-point-body">Quartz precision and statement design from £80 to £200. Made for real life, not a safe.</div></div>
-      </div>
-      <a href="#waitlist" class="story-cta">Join the Waitlist</a>
-    </div>
-    <div class="story-visual">
-      <div class="story-visual-wrap">
-        <div class="london-time-badge">
-          <span class="ltb-label">London</span><span class="ltb-divider"></span>
-          <span class="ltb-time" id="londonTime">00:00:00</span><span class="ltb-tz">GMT</span>
+    <div class="signup rv">
+      <h3>Be first to know. Every drop is limited.</h3>
+      <form class="wait-form" id="wait-form">
+        <div class="row">
+          <input type="email" name="email" placeholder="Your email" required aria-label="Your email">
+          <button class="btn btn-solid" type="submit">Join the list</button>
         </div>
-        <div class="story-card">
-          <div class="story-badge">RAVERO London</div>
-          <div class="story-mini">
-            <div class="story-mini-kicker">Brand Signal</div>
-            <div class="story-mini-title">Forge Chrono Sport</div>
-            <div class="story-mini-text">Dark, precise and athletic, with the Signal glowing at twelve. Coming in Drop 02.</div>
-          </div>
-        </div>
-      </div>
+      </form>
+      <div class="wait-note">No noise. One email per drop.</div>
     </div>
   </div>
-</section>
-
-<!-- ============ FEATURES STRIP (live-site layout) ============ -->
-<section id="features">
-  <div class="feat"><svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-    <div class="feat-title">Premium Materials</div><div class="feat-body">Selected cases, straps, and finishing built for lasting daily performance.</div></div>
-  <div class="feat"><svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
-    <div class="feat-title">Quartz Precision</div><div class="feat-body">Reliable modern quartz movements for accurate, low-maintenance timekeeping.</div></div>
-  <div class="feat"><svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L4 6v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V6l-8-4z"/><polyline points="9 12 11 14 15 10"/></svg>
-    <div class="feat-title">Built to Endure</div><div class="feat-body">Designed for everyday use, active wear, and real-world reliability.</div></div>
-  <div class="feat"><svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="10" width="4" height="4" rx=".5"/><rect x="9" y="10" width="7" height="4" rx=".5"/><rect x="18" y="10" width="4" height="4" rx=".5"/></svg>
-    <div class="feat-title">The Signal on Every Dial</div><div class="feat-body">Dot. Dash. Dot. The letter R in Morse, in Signal Red, at twelve on every RAVERO.</div></div>
-  <div class="feat"><svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="2" x2="12" y2="22"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-    <div class="feat-title">Designed in London</div><div class="feat-body">London-inspired identity with a bold visual language for the next generation.</div></div>
 </section>
 
 <!-- ============ MOMENTS ============ -->
@@ -233,74 +214,6 @@
   </div>
 </section>
 
-<!-- ============ WAITLIST ============ -->
-<section class="wait-sec" id="waitlist">
-  <div class="wrap">
-    <div class="wait-box rv">
-      <div class="sec-label">The waitlist</div>
-      <h2 class="sec">Be first to know.<br><span class="red">Every drop is limited.</span></h2>
-      <p class="lead">Register your interest in Aura and the drops that follow. No payment, no commitment. We'll tell you before anyone else when each one is ready.</p>
-
-      <form class="wait-form" id="wait-form" novalidate>
-        <div class="row">
-          <input type="email" name="email" placeholder="Your email" required aria-label="Your email">
-          <button class="btn btn-solid" type="submit">Join the list</button>
-        </div>
-        <select name="interest" aria-label="Which collection interests you most?">
-          <option value="">Which collection interests you most? (optional)</option>
-          <option>Aura</option><option>Forge</option><option>Kin</option>
-          <option>Meridian</option><option>True</option><option>Prime</option>
-        </select>
-        <label class="consent"><input type="checkbox" name="consent" required> I'm happy to get RAVERO emails about drops. I can unsubscribe at any time. See the <a href="privacy.html">privacy notice</a>.</label>
-        <div class="wait-note" id="wait-err" style="display:none;color:#e2606c">Sorry, that didn't go through. Please try again.</div>
-      </form>
-      <div class="wait-done" id="wait-done">
-        <b>You're on the list.</b>
-        <p>Thank you. You'll hear from us before Drop 01 opens. One email per drop, nothing more.</p>
-      </div>
-      <div class="wait-note">No noise. One email per drop.</div>
-
-      <div class="counter">
-        <div><b>06</b><span>Collections</span></div>
-        <div><b>£80–£200</b><span>Price range</span></div>
-        <div><b>01</b><span>Signal on every dial</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="faq-sec" id="faq">
-  <div class="wrap">
-    <div class="sec-label rv">Questions</div>
-    <h2 class="sec rv">Before you ask.</h2>
-    <div class="faq rv">
-      <details><summary>When can I buy Aura?</summary><p>Aura is the first drop. Join the waitlist and you'll be told first when it opens. We're not taking orders or payments yet.</p></details>
-      <details><summary>What does a RAVERO cost?</summary><p>Our collections are priced between £80 and £200. Aura is planned at £149.</p></details>
-      <details><summary>What movement is inside?</summary><p>Every RAVERO uses a modern quartz movement for accurate, low-maintenance timekeeping.</p></details>
-      <details><summary>What is the red mark at twelve?</summary><p>That's the Signal: dot, dash, dot. The letter R in Morse code, in Signal Red. Every RAVERO carries it.</p></details>
-      <details><summary>Where are you based?</summary><p>RAVERO is designed in London. Say hello at <a href="mailto:hello@raverolondon.com" style="text-decoration:underline">hello@raverolondon.com</a>.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT (live-site layout) ============ -->
-<section id="contact">
-  <div>
-    <div class="cl-label">Get in Touch</div>
-    <div class="cl-title">Let's Talk.</div>
-    <p class="cl-body">Questions about Aura, the drops or the brand? We'd love to hear from you.</p>
-  </div>
-  <div class="cr-links">
-    <div class="cr-email">General: <a href="mailto:hello@raverolondon.com">hello@raverolondon.com</a></div>
-    <div class="cr-social">
-      <a href="#" class="cr-soc" title="Placeholder: add Instagram link">Instagram</a>
-      <a href="#" class="cr-soc" title="Placeholder: add TikTok link">TikTok</a>
-      <a href="#" class="cr-soc" title="Placeholder: add YouTube link">YouTube</a>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FOOTER ============ -->
 <footer>
   <div class="wrap">
@@ -318,28 +231,25 @@
       </div>
       <div class="foot-links">
         <div>
-          <h4>Watches</h4>
-          <a href="#collections">Aura · Drop 01</a>
-          <a href="#collections">All collections</a>
-          <a href="#waitlist">Join the waitlist</a>
+          <h4>Shop</h4>
+          <a href="#aura">Aura</a>
+          <a href="#collections">Coming drops</a>
         </div>
         <div>
           <h4>Brand</h4>
-          <a href="#story">Our Story</a>
+          <a href="#signal">The Signal</a>
           <a href="#moments">Moments</a>
-          <a href="#faq">FAQ</a>
-          <a href="#contact">Contact</a>
         </div>
         <div>
           <h4>Connect</h4>
-          <a href="#" title="Placeholder: add Instagram link">Instagram</a>
-          <a href="#" title="Placeholder: add TikTok link">TikTok</a>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
           <a href="mailto:hello@raverolondon.com">hello@raverolondon.com</a>
         </div>
       </div>
     </div>
     <div class="copyright">
-      <span>© <span id="year">2026</span> Ravero London. All rights reserved. · <a href="privacy.html" style="text-decoration:underline">Privacy</a></span>
+      <span>© <span id="year">2026</span> Ravero London. All rights reserved.</span>
       <span>Designed in London</span>
     </div>
   </div>
