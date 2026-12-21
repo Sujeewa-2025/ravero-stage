@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -23,26 +23,25 @@
 <div class="stage-bar"><b>●</b> Staging preview · Investor presentation · Not open for sale</div>
 
 <!-- ============ NAV ============ -->
-<nav>
-  <div class="nav-inner">
-    <a class="logo" href="#top" aria-label="RAVERO London home">
-      <svg class="monogram" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-        <rect x="8" y="2" width="3.5" height="3.5" fill="#C81E2E"/>
-        <rect x="14" y="2" width="10" height="3.5" fill="#C81E2E"/>
-        <rect x="27" y="2" width="3.5" height="3.5" fill="#C81E2E"/>
-        <path d="M8 38 V11 h12 a7.5 7.5 0 0 1 0 15 H13.5 l12.5 12" stroke="#F4F1EC" stroke-width="3.4" fill="none"/>
+<nav id="navbar">
+  <a class="nav-logo" href="#top" aria-label="RAVERO London home">
+    <svg class="nav-crest" viewBox="0 0 60 70" fill="none" aria-hidden="true">
+        <path d="M30 2L4 12V36C4 52 16 64 30 68C44 64 56 52 56 36V12L30 2Z" stroke="#CC0000" stroke-width="1.5"/>
+        <path d="M30 10L10 18V36C10 49 19 58 30 62C41 58 50 49 50 36V18L30 10Z" stroke="#222" stroke-width="1"/>
+        <text x="30" y="42" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="20" fill="#fff">R</text>
       </svg>
-      <div class="wordmark">RAVERO<small>— LONDON —</small></div>
-    </a>
-    <div class="nav-links">
-      <a href="#aura">Aura</a>
-      <a href="#signal">The Signal</a>
-      <a href="#collections">Collections</a>
-      <a href="#moments">Moments</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+    <div class="nav-r">RAVERO</div>
+    <div class="nav-l">— LONDON —</div>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link active" href="#top">Home</a>
+    <a class="nav-link" href="#aura">Aura</a>
+    <a class="nav-link" href="#signal">The Signal</a>
+    <a class="nav-link" href="#collections">Collections</a>
+    <a class="nav-link" href="#moments">Moments</a>
+    <a class="nav-link" href="#faq">FAQ</a>
   </div>
+  <a class="nav-btn" href="#waitlist">Join the Waitlist</a>
 </nav>
 
 <!-- ============ HERO ============ -->
@@ -50,8 +49,9 @@
   <div class="hero-light" aria-hidden="true"></div>
   <div class="hero-grid wrap">
     <div class="hero-copy">
-      <div class="kicker"><b>Drop 01</b> · Aura · Designed in London</div>
+      <div class="hero-eyebrow">Drop 01 · Aura · Designed in London</div>
       <h1><span class="l1">Before</span><span class="l2">you speak.</span><span class="l3 red">They know.</span></h1>
+      <div class="hero-rule"></div>
       <p class="sub">Aura. A black octagonal case, eight exposed screws, and one red mark at twelve: <b>dot. dash. dot.</b> The letter R in Morse. Most people see a striking watch. The ones who know the code, know.</p>
       <div class="hero-cta">
         <a class="btn btn-solid" href="#waitlist">Join the Aura waitlist</a>
@@ -117,61 +117,79 @@
       </div>
       <p class="lead" style="margin-top:0;max-width:420px">Each collection carries a different meaning, in one sharp London visual language. Quartz precision, priced from £80 to £200.</p>
     </div>
-    <div class="coll-grid">
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/aura-angle-a.jpg" alt="RAVERO Aura at an angle" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>Aura</b><span class="tag live">Drop 01</span></div>
-          <div class="theme">Quiet Dominance</div>
-          <p>Presence before words. For those who command attention without trying too hard.</p>
-          <div class="who">Worn for: the interview, the pitch, the room you walk into.</div>
+    <div class="col-grid">
+      <a class="col-card c-aura is-live" href="#aura">
+        <div class="card-img" style="background-image:url('assets/img/aura-angle-a.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">01</div><div class="card-drop">Drop 01 · Now on the waitlist</div>
+        <div class="card-body">
+          <div class="card-name">Aura</div>
+          <div class="card-territory">Quiet Dominance</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Presence before words. For those who command attention without trying too hard.</div>
+          <div class="card-explore">Meet Aura</div>
         </div>
-      </article>
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/forge.jpg" alt="RAVERO Forge chronograph with orange dial and strap" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>Forge</b><span class="tag">Drop 02</span></div>
-          <div class="theme">The Becoming</div>
-          <p>Transformation under pressure. Discipline today, strength tomorrow. Home of the Forge Chrono Sport.</p>
-          <div class="who">Worn for: the early session, the final rep, the comeback.</div>
+      </a>
+      <a class="col-card c-forge" href="#waitlist">
+        <div class="card-img" style="background-image:url('assets/img/forge.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">02</div><div class="card-drop">Drop 02</div>
+        <div class="card-body">
+          <div class="card-name">Forge</div>
+          <div class="card-territory">The Becoming</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Transformation under pressure. Discipline today, strength tomorrow. Home of the Forge Chrono Sport.</div>
+          <div class="card-explore">Get drop news</div>
         </div>
-      </article>
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/kin.jpg" alt="RAVERO Kin watch with cushion case on a city street at night" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>Kin</b><span class="tag">Drop 03</span></div>
-          <div class="theme">Urban Belonging</div>
-          <p>Tribe. Friendship. City movement. A watch for shared identity.</p>
-          <div class="who">Worn for: the crew, the night out, the city that raised you.</div>
+      </a>
+      <a class="col-card c-kin" href="#waitlist">
+        <div class="card-img" style="background-image:url('assets/img/kin.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">03</div><div class="card-drop">Drop 03</div>
+        <div class="card-body">
+          <div class="card-name">Kin</div>
+          <div class="card-territory">Urban Belonging</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Tribe. Friendship. City movement. A watch for shared identity.</div>
+          <div class="card-explore">Get drop news</div>
         </div>
-      </article>
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/meridian.jpg" alt="RAVERO Meridian watch with navy dial" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>Meridian</b><span class="tag">Drop 04</span></div>
-          <div class="theme">Time, Owned</div>
-          <p>Intentional living, inspired by Greenwich, where the world's time begins. Own your hour. Own your direction.</p>
-          <div class="who">Worn for: the plan, the journey, the first hour of your own day.</div>
+      </a>
+      <a class="col-card c-meridian" href="#waitlist">
+        <div class="card-img" style="background-image:url('assets/img/meridian.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">04</div><div class="card-drop">Drop 04</div>
+        <div class="card-body">
+          <div class="card-name">Meridian</div>
+          <div class="card-territory">Time, Owned</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Intentional living, inspired by Greenwich. Own your hour. Own your direction.</div>
+          <div class="card-explore">Get drop news</div>
         </div>
-      </article>
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/true.jpg" alt="RAVERO True watch with grey stone-effect dial" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>True</b><span class="tag">Drop 05</span></div>
-          <div class="theme">Real Over Perfect</div>
-          <p>Authentic. Unfiltered. Built for real life. No filter. No fake.</p>
-          <div class="who">Worn for: every day that doesn't make the highlight reel.</div>
+      </a>
+      <a class="col-card c-true" href="#waitlist">
+        <div class="card-img" style="background-image:url('assets/img/true.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">05</div><div class="card-drop">Drop 05</div>
+        <div class="card-body">
+          <div class="card-name">True</div>
+          <div class="card-territory">Real Over Perfect</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Authentic. Unfiltered. Built for real life. No filter. No fake.</div>
+          <div class="card-explore">Get drop news</div>
         </div>
-      </article>
-      <article class="coll rv">
-        <div class="pic"><img src="assets/img/prime.jpg" alt="RAVERO Prime watch with black dial and leather strap" loading="lazy"></div>
-        <div class="body">
-          <div class="top"><b>Prime</b><span class="tag">Drop 06</span></div>
-          <div class="theme">The Confidence Shift</div>
-          <p>Ready for important moments. Milestones. New beginnings. The first step that changes everything.</p>
-          <div class="who">Worn for: the graduation, the promotion, the new start.</div>
+      </a>
+      <a class="col-card c-prime" href="#waitlist">
+        <div class="card-img" style="background-image:url('assets/img/prime.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-num">06</div><div class="card-drop">Drop 06</div>
+        <div class="card-body">
+          <div class="card-name">Prime</div>
+          <div class="card-territory">The Confidence Shift</div>
+          <div class="card-rule"></div>
+          <div class="card-desc">Ready for important moments. Milestones. New beginnings. The first step that changes everything.</div>
+          <div class="card-explore">Get drop news</div>
         </div>
-      </article>
+      </a>
     </div>
 
     <div class="feature rv">
@@ -280,13 +298,12 @@
     <div class="foot-grid">
       <div>
         <a class="logo" href="#top">
-          <svg class="monogram" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <rect x="8" y="2" width="3.5" height="3.5" fill="#C81E2E"/>
-            <rect x="14" y="2" width="10" height="3.5" fill="#C81E2E"/>
-            <rect x="27" y="2" width="3.5" height="3.5" fill="#C81E2E"/>
-            <path d="M8 38 V11 h12 a7.5 7.5 0 0 1 0 15 H13.5 l12.5 12" stroke="#F4F1EC" stroke-width="3.4" fill="none"/>
-          </svg>
-          <div class="wordmark">RAVERO<small>— LONDON —</small></div>
+          <svg class="foot-crest" viewBox="0 0 60 70" fill="none" aria-hidden="true">
+        <path d="M30 2L4 12V36C4 52 16 64 30 68C44 64 56 52 56 36V12L30 2Z" stroke="#CC0000" stroke-width="1.5"/>
+        <path d="M30 10L10 18V36C10 49 19 58 30 62C41 58 50 49 50 36V18L30 10Z" stroke="#222" stroke-width="1"/>
+        <text x="30" y="42" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="20" fill="#fff">R</text>
+      </svg>
+          <div class="foot-word"><b>RAVERO</b><span>— LONDON —</span></div>
         </a>
         <div class="foot-tag">Before you speak.<br><span class="red">They know.</span></div>
       </div>

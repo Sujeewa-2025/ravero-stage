@@ -35,9 +35,9 @@ function dialSVG(o){
     <rect x="187.5" y="80" width="7" height="7" rx="1" fill="#C81E2E"/>
     <rect x="199" y="80" width="22" height="7" rx="1" fill="#C81E2E"/>
     <rect x="225.5" y="80" width="7" height="7" rx="1" fill="#C81E2E"/>
-    <text x="210" y="${chrono?132:142}" text-anchor="middle" fill="${text}" font-family="Archivo, sans-serif" font-weight="800" font-size="15" letter-spacing="5">RAVERO</text>
-    <text x="210" y="${chrono?148:158}" text-anchor="middle" fill="${sub}" font-family="Inter, sans-serif" font-size="6.5" letter-spacing="4">— LONDON —</text>
-    <text x="210" y="${chrono?306:300}" text-anchor="middle" fill="${sub}" font-family="Inter, sans-serif" font-size="7" letter-spacing="3">${name.toUpperCase()}</text>
+    <text x="210" y="${chrono?132:142}" text-anchor="middle" fill="${text}" font-family="Montserrat, sans-serif" font-weight="800" font-size="15" letter-spacing="5">RAVERO</text>
+    <text x="210" y="${chrono?148:158}" text-anchor="middle" fill="${sub}" font-family="Montserrat, sans-serif" font-size="6.5" letter-spacing="4">— LONDON —</text>
+    <text x="210" y="${chrono?306:300}" text-anchor="middle" fill="${sub}" font-family="Montserrat, sans-serif" font-size="7" letter-spacing="3">${name.toUpperCase()}</text>
     ${subdials}
     <rect x="206.5" y="120" width="7" height="95" rx="3.5" fill="${hands}" transform="rotate(312 210 210)"/>
     <rect x="207.5" y="145" width="5" height="70" rx="2.5" fill="${hands}" transform="rotate(35 210 210)"/>
@@ -153,12 +153,12 @@ function auraStudio(uid){
     <rect class="sig-b" x="285" y="${cy-145}" width="30" height="12" rx="2" fill="#E0283A"/>
     <rect class="sig-c" x="321" y="${cy-145}" width="11" height="12" rx="2" fill="#E0283A"/>
   </g>
-  <text x="${cx}" y="${cy-76}" text-anchor="middle" fill="#F4F1EC" font-family="Archivo, sans-serif" font-weight="800" font-size="19" letter-spacing="7">RAVERO</text>
-  <text x="${cx}" y="${cy-60}" text-anchor="middle" fill="#8A8D91" font-family="Inter, sans-serif" font-size="7.5" letter-spacing="4.5">— LONDON —</text>
+  <text x="${cx}" y="${cy-76}" text-anchor="middle" fill="#F4F1EC" font-family="Montserrat, sans-serif" font-weight="800" font-size="19" letter-spacing="7">RAVERO</text>
+  <text x="${cx}" y="${cy-60}" text-anchor="middle" fill="#8A8D91" font-family="Montserrat, sans-serif" font-size="7.5" letter-spacing="4.5">— LONDON —</text>
   <!-- date window at 6 -->
   <rect x="${cx-15}" y="${cy+78}" width="30" height="22" rx="2" fill="#0a0a0b" stroke="#6c6f75" stroke-width="1.2"/>
-  <text x="${cx}" y="${cy+94}" text-anchor="middle" fill="#F4F1EC" font-family="Archivo, sans-serif" font-weight="700" font-size="13">21</text>
-  <text x="${cx}" y="${cy+58}" text-anchor="middle" fill="#C81E2E" font-family="Archivo, sans-serif" font-weight="800" font-size="10" letter-spacing="5">AURA</text>
+  <text x="${cx}" y="${cy+94}" text-anchor="middle" fill="#F4F1EC" font-family="Montserrat, sans-serif" font-weight="700" font-size="13">21</text>
+  <text x="${cx}" y="${cy+58}" text-anchor="middle" fill="#C81E2E" font-family="Montserrat, sans-serif" font-weight="800" font-size="10" letter-spacing="5">AURA</text>
   <!-- hands at 10:09: skeleton sword with lume -->
   <g filter="url(#${u('soft')})">
     <g transform="rotate(-55 ${cx} ${cy})"><path d="M${cx} ${cy-96} L${cx+9} ${cy-70} L${cx+6} ${cy+14} L${cx-6} ${cy+14} L${cx-9} ${cy-70} Z" fill="url(#${u('hand')})"/>
