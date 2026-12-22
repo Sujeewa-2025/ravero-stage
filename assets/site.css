@@ -798,3 +798,9 @@ footer .logo{flex-direction:column;align-items:flex-start;gap:6px}
   radial-gradient(130% 100% at 72% 45%,rgba(8,8,8,0) 50%,rgba(8,8,8,.55) 100%),
   linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 18%)!important}
 @media(max-width:900px){.hero-bg{filter:none!important}}
+
+/* v20: colour and glow back, closer, light pool on RAVERO LONDON AURA (baked into the image) */
+.hero-bg{background-image:url('img/aura-hero-v7.jpg?v=20')!important;filter:none!important;background-position:right center!important}
+.hero::before{background:
+  linear-gradient(90deg,rgba(8,8,8,.8) 0%,rgba(8,8,8,.5) 28%,rgba(8,8,8,0) 55%),
+  linear-gradient(0deg,#0a0a0a 0%,rgba(10,10,10,0) 18%)!important}
